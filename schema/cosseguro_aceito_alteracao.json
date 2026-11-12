@@ -61,7 +61,7 @@
     },
     "apolice_codigo_lider": {
         "type": "string",
-        "description": "Identificador do Ap\u00f3lice, Bilhete, Contrato Coletivo ou Certificado de participante Individual da Seguradora L\u00edder",
+        "description": "Identificador da Ap\u00f3lice, Bilhete ou Contrato Coletivo da Seguradora L\u00edder",
         "size": "60",
         "nullable": false
     },
@@ -85,13 +85,13 @@
     },
     "data_inicio": {
         "type": "date",
-        "description": "Data de In\u00edcio de Vig\u00eancia",
+        "description": "Data de In\u00edcio de Vig\u00eancia da Altera\u00e7\u00e3o do Cosseguro",
         "size": "10",
         "nullable": false
     },
     "data_termino": {
         "type": "date",
-        "description": "Data de Fim de Vig\u00eancia",
+        "description": "Data de Fim de Vig\u00eancia da Altera\u00e7\u00e3o do Cosseguro",
         "size": "10",
         "nullable": false
     },
@@ -115,7 +115,7 @@
     },
     "valor_total_moeda_original": {
         "type": "decimal(18,2)",
-        "description": "Valor Total do Pr\u00eamio/Contribui\u00e7\u00e3o na Moeda Original",
+        "description": "Valor Total do Pr\u00eamio na moeda original",
         "size": "18,2",
         "nullable": true
     },
@@ -168,6 +168,6 @@
         ],
         "description": "Cobertura de Seguro",
         "size": "-",
-        "nullable": true
+        "nullable": false
     }
 }
